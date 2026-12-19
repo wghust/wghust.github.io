@@ -387,7 +387,7 @@ article b{display:block;margin:6px 0}
 <body>
 <svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs>
-<image id="original" width="1530" height="2720" href="./duel.jpg"/>
+<image id="original" width="1530" height="2720" href="./duel.webp"/>
 <clipPath id="char">
 <path fill-rule="evenodd" clip-rule="evenodd" d="M1530 321 Q1480 340 1452 346 Q1413 344 1382 369 Q1280 330 1265 337 Q1250 340 1250 369 Q1250 374 1260 381 Q1324 407 1359 438 C1380 508 1431 560 1449 647 Q1460 684 1451 741 C1420 702 1389 673 1364 620 Q1336 577 1261 555 Q1200 529 1185 512 C1189 486 1171 470 1152 486 L1145 493 Q1127 486 1118 486 L1056 448 Q1029 438 1030 465 Q1029 476 1049 485 L1096 521 L1103 541 Q1046 613 1004 661 L992 664 Q1001 619 1016 562 Q1023 523 997 527 Q987 528 979 549 L900 706 C876 722 880 745 846 782 Q824 802 853 856 Q829 899 800 917 Q781 918 775 924 L769 947 Q765 972 791 1000 Q798 1009 813 1014 Q825 1038 841 1042 L842 1032 L879 1055 Q926 1071 952 1043 Q993 983 1069 975 C1124 974 1176 1068 1175 1100 Q1126 1138 1128 1216 Q1095 1255 1076 1305 C1030 1317 1005 1364 938 1377 Q882 1353 861 1351 L822 1373 Q808 1383 813 1432 L830 1468 L792 1492 Q769 1524 822 1587 L836 1545 L853 1538 Q857 1597 918 1608 Q956 1612 970 1584 Q941 1588 911 1551 L965 1533 Q1013 1512 1014 1460 L1124 1404 Q1134 1398 1144 1372 L1194 1302 L1229 1456 Q1080 1636 1166 1746 L1220 1781 Q1210 1804 1170 1815 L1100 1908 L1312 1914 Q1445 1848 1398 1781 Q1375 1750 1385 1718 L1443 1679 Q1492 1694 1530 1694 Z M1143 589 L1180 613 Q1191 618 1242 701 Q1269 743 1268 815 L1175 735 Q1146 694 1102 675 Z M1436 803 Q1429 778 1427 754 L1447 763 Z"/>
 </clipPath>
@@ -675,11 +675,25 @@ function health(){
   bar.className=value<=.2*maxHP?'danger':value<=.4*maxHP?'low':''
  }
 }
+// Let the next cinematic load in the background during the preceding questions.
+const prefetched=new Set()
+function prepareScene(id){
+ if(location.protocol==='file:'||!film[id].startsWith('./')||prefetched.has(id)||navigator.connection?.saveData)return
+ prefetched.add(id)
+ fetch(film[id],{priority:'low'}).then(response=>{
+  if(!response.ok)throw Error('Unavailable')
+  return response.blob()
+ }).then(blob=>{
+  if(blob.type.startsWith('video/'))film[id]=URL.createObjectURL(blob)
+ }).catch(()=>prefetched.delete(id))
+}
 function ready(){
  mode('ready')
  health()
  $('#turn').textContent=String(stats.turn).padStart(2,'0')
  setupMoves()
+ if(stats.turn===5)prepareScene('evolve')
+ if(stats.turn===9)prepareScene('finale')
  $('#progress').innerHTML=questions.map((_,i)=>{
   const entry=stats.log[i]
   return '<i class="'+(entry?(entry.ok?'pass':'miss'):i===stats.turn-1?'current':'')+'"></i>'
@@ -823,7 +837,7 @@ function playClip(kind,subtitle,title,done){
   if(!current()||run.paused)return
   player.classList.add('loading')
   clearTimeout(run.timer)
-  run.timer=setTimeout(()=>{if(current()&&!run.paused)failed()},22000)
+  run.timer=setTimeout(()=>{if(current()&&!run.paused)failed()},55000)
  }
  function failed(){
   if(!current())return
@@ -862,6 +876,7 @@ function playClip(kind,subtitle,title,done){
  pauseBtn.onclick=()=>run.paused?resume():pause()
  video.onpause=()=>{if(current()&&!video.ended&&!run.paused&&video.currentTime>0)pause()}
  video.onwaiting=waiting
+ video.onprogress=()=>{if(current()&&player.classList.contains('loading'))waiting()}
  video.onplaying=()=>{
   if(!current())return
   clearTimeout(run.timer)
@@ -884,7 +899,7 @@ function finishClip(){
  const run=active
  active=null
  clearTimeout(run.timer)
- video.onended=video.onerror=video.onplaying=video.onpause=video.onwaiting=video.ontimeupdate=null
+ video.onended=video.onerror=video.onplaying=video.onpause=video.onwaiting=video.onprogress=video.ontimeupdate=null
  video.pause()
  player.hidden=true
  pauseBtn.onclick=null
@@ -946,7 +961,7 @@ $('#help').onclick=()=>{
  <p>Choose a move for Charizard, then answer the question. A correct answer lands your attack. A wrong answer lets Dragonite hit back for 30 HP. After all 10 questions, the dragon with more HP wins.</p>
  ${moves.map(([id,name,dmg,,tip])=>'<div class="rule"><svg viewBox="0 0 120 120"><use href="#'+id+'"/></svg><b>'+name+'</b><span>'+dmg+' DMG · '+tip+'</span></div>').join('')}
  <p>New moves unlock in rounds 4 and 7. Each slot keeps its damage and recharge time. Select both correct options on question 3. For questions 9 and 10, choose TRUE or FALSE.</p>
- <p>Press 1–4 for moves, A–D or T/F for answers and P to pause and Space to skip a clip.</p><button class="primary">Got it</button>`)
+ <p>Press 1–4 for moves, A–D or T/F for answers, P to pause and Space to skip a clip.</p><button class="primary">Got it</button>`)
  $('.primary').onclick=dismiss
 }
 document.addEventListener('keydown',e=>{
