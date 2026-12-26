@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>小王说AI · 2026.12.26｜这头狼身上有近 500 万根毛</title>
-<meta name="description" content="盯住北极狼的耳朵，看看这一甩。96 秒回顾 X 上的 4 个 AI 案例和 4 条新闻。">
-<meta property="og:image" content="https://wghust.github.io/xiaowang-ai/2026-12-26/cover.png">
+<meta name="description" content="白狼甩了一身水，旁边那只小的躲都没地儿躲。小王带你看 12 月 26 日 X 上的 4 个 AI 案例和 4 条新闻。">
+<meta property="og:image" content="https://wghust.github.io/xiaowang-ai/2026-12-26/cover.png?v=82faecc9ed">
 <meta name="theme-color" content="#091722">
 <style>
 *{box-sizing:border-box}
@@ -45,38 +45,60 @@ details p{font-size:15px;margin:0 0 12px}
 details .downloads a{padding:9px 12px;font-size:14px}
 footer{padding:22px 0 38px;border-top:1px solid var(--line);justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--sub);font-size:13px}
 @media(max-width:740px){header{padding:13px 0}.brand{font-size:19px}.brand img{height:36px;width:36px}main{display:flex;flex-direction:column;gap:20px;padding:17px 0}.player{position:static;width:100%}video{width:min(100%,35svh);margin:auto;max-height:none;border-radius:14px}h1{font-size:clamp(24px,6.8vw,32px);margin:9px 0}.row button{font-size:15px;gap:10px}.downloads a{font-size:14px;padding:11px 14px}p{font-size:15px;margin-bottom:14px}h2{margin-top:22px}}
+.profile{background:url('host.png?v=81a3a2d3d5') 0 0/300% auto;width:44px;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 1px var(--mint)}
+.modes{display:flex;margin:13px auto 0;gap:6px;border-radius:33px;background:#102532;padding:5px;width:fit-content}
+.modes button{font-weight:600;font-size:14px;border-radius:24px;padding:8px 17px}
+.modes button[aria-pressed=true]{background:var(--mint);color:#0b2534}
+video{max-height:calc(100svh - 200px)}
+details img{width:100%;display:block;border-radius:14px;margin:0 0 14px}
+@media(max-width:740px){.profile{width:36px}.modes button{padding:8px 13px}}
 </style>
 </head>
 <body>
-<header><div class="brand"><img src="host.png" alt="">小王说AI</div><time datetime="2026-12-26">2026.12.26</time></header>
+<header><div class="brand"><span class="profile" aria-hidden="true"></span>小王说AI</div><time datetime="2026-12-26">2026.12.26</time></header>
 <main>
-<div class="player"><video controls playsinline preload="metadata" poster="cover.png" src="episode.mp4" aria-label="小王说AI，12月26日完整版">请下载下方 MP4 观看。</video></div>
+<div class="player"><video controls playsinline preload="metadata" poster="cover.png?v=82faecc9ed" src="episode.mp4?v=82cbab55df" aria-label="小王说AI，12月26日完整版">请下载下方 MP4 观看。</video>
+<div class="modes"><button aria-pressed="true" id="all">正片　1:48</button><button aria-pressed="false" id="host">小王出镜　0:18</button></div></div>
 <article>
-<div class="kicker">X 上的 AI 案例与速读　 /　01:36</div>
+<div class="kicker">X 上的 AI 案例与速读　 /　01:48</div>
 <h1>这头狼身上有<br>近 <span>500 万</span> 根毛</h1>
-<p>先看白狼的耳朵，再看机器人出拳时的脚跟。你觉得哪个细节最像真的？</p>
-<div class="downloads"><a href="episode.mp4" download="小王说AI-1226.mp4">下载视频 ↓</a><a href="cover.png" download="小王说AI-封面.png">封面 ↓</a><a href="captions.srt" download="小王说AI-字幕.srt">字幕 ↓</a></div>
+<p>我头一遍光顾着看旁边的小狼了，根本没注意它俩住在哪儿。等镜头拉远，你再看一眼。</p>
+<div class="downloads"><a href="episode.mp4?v=82cbab55df" download="小王说AI-1226.mp4">下载视频 ↓</a><a href="cover.png?v=82faecc9ed" download="小王说AI-封面.png">封面 ↓</a><a href="captions.srt?v=b02fec8ee6" download="小王说AI-字幕.srt">字幕 ↓</a></div>
 <h2>选段播放</h2>
 <div id="chapters"></div>
-<details open><summary>本期素材</summary>
-<div class="downloads"><a download="小王说AI-发布文案.txt" href="post.txt">发布文案 ↓</a><a download="小王.png" href="host.png">主持人图 ↓</a><a download="小王说AI-节目单与来源.md" href="sources.md">节目单与来源 ↓</a></div></details>
+<details open><summary>本期素材</summary><a href="host.png?v=81a3a2d3d5"><img src="host.png?v=81a3a2d3d5" alt="小王六个出镜动作的定妆图"></a>
+<div class="downloads"><a download="小王说AI-发布文案.txt" href="post.txt?v=c303109c18">发布文案 ↓</a><a download="小王定妆.png" href="host.png?v=81a3a2d3d5">定妆图 ↓</a><a download="小王-六段出镜.mp4" href="reel.mp4?v=dff7a41a8c">出镜合集 ↓</a><a download="口播稿.txt" href="script.txt?v=65e88a4000">口播稿 ↓</a><a download="小王说AI-节目单与来源.md" href="sources.md?v=670e39baf2">节目单与来源 ↓</a></div></details>
 </article>
 </main>
-<footer><span>小王说AI　·　虚拟主播与合成配音</span><span>1080 × 1920　/　30 fps　/　MP4 · 103.8 MB</span></footer>
+<footer><span>小王说AI　·　12 月 26 日</span><span>1080 × 1920　/　30 fps　/　MP4</span></footer>
 <script>
 const chapters=[
-[0,'开场 · 盯住这对狼耳朵','AravSrinivas/status/2136510272278008137'],
-[383,'北极狼的湿毛是怎么算的？','AravSrinivas/status/2136510272278008137'],
-[665,'机器人出拳，先看脚跟','op7418/status/2136314128528740462'],
-[980,'踩着滑板冲下旧金山花街','higgsfield_ai/status/2136478641848463818'],
-[1251,'走进艾柯的米兰藏书室','emollick/status/2136522121220120739'],
-[1489,'阿波罗 8 号照片中的闪光','JChengWSJ/status/2136348968720154891'],
-[1810,'Claude 为何改了训练数据？','_sholtodouglas/status/2136543791209455758'],
-[2081,'22 万块显卡用上星链软件','elonmusk/status/2136553813024854368'],
-[2444,'Grok Bot 处理游戏录像','elonmusk/status/2136252695493132309'],
-[2648,'拉远镜头，再看这片雪林','AravSrinivas/status/2136510272278008137']
+[0,'白狼一甩水，小的没躲开','AravSrinivas/status/2136510272278008137'],
+[351,'北极狼的湿毛是怎么算的？','AravSrinivas/status/2136510272278008137'],
+[594,'机器人出拳，先看脚跟','op7418/status/2136314128528740462'],
+[941,'踩着滑板冲下旧金山花街','higgsfield_ai/status/2136478641848463818'],
+[1239,'走进艾柯的米兰藏书室','emollick/status/2136522121220120739'],
+[1544,'阿波罗 8 号照片中的闪光','JChengWSJ/status/2136348968720154891'],
+[1928,'Claude 为何改了训练数据？','_sholtodouglas/status/2136543791209455758'],
+[2239,'22 万块显卡用上星链软件','elonmusk/status/2136553813024854368'],
+[2693,'Grok Bot 处理游戏录像','elonmusk/status/2136252695493132309'],
+[2953,'拉远镜头，再看这片雪林','AravSrinivas/status/2136510272278008137']
 ];
 const video=document.querySelector('video');
+const mainButton=document.querySelector('#all'),hostButton=document.querySelector('#host');
+let short=false;
+function play(useShort,start=0){
+ if(short!==useShort){
+  short=useShort;
+  video.src=short?'reel.mp4?v=dff7a41a8c':'episode.mp4?v=82cbab55df';
+  video.setAttribute('aria-label',short?'小王的六段出镜':'小王说AI，12月26日完整版');
+  mainButton.setAttribute('aria-pressed',String(!short));
+  hostButton.setAttribute('aria-pressed',String(short));
+ }
+ video.currentTime=start;video.play().catch(()=>video.focus());
+ if(video.getBoundingClientRect().top<0)video.scrollIntoView({block:'center'});
+}
+mainButton.onclick=()=>play(false);hostButton.onclick=()=>play(true);
 const pad=n=>String(n).padStart(2,'0');
 const rows=chapters.map(([frame,title,post])=>{
  const row=document.createElement('div'),button=document.createElement('button'),link=document.createElement('a'),stamp=document.createElement('time');
@@ -84,11 +106,11 @@ const rows=chapters.map(([frame,title,post])=>{
  const sec=Math.round(frame/30);
  stamp.textContent=pad(Math.floor(sec/60))+':'+pad(sec%60);
  button.append(stamp,title);
- button.onclick=()=>{video.currentTime=frame/30;video.play().catch(()=>video.focus());if(video.getBoundingClientRect().top<0)video.scrollIntoView({block:'center'});};
+ button.onclick=()=>play(false,frame/30);
  link.href='https://x.com/'+post;link.textContent='原帖 ↗';link.target='_blank';link.rel='noopener noreferrer';
  row.append(button,link);document.querySelector('#chapters').append(row);return button;
 });
-video.ontimeupdate=()=>rows.forEach((b,i)=>b.setAttribute('aria-current',String(video.currentTime>=chapters[i][0]/30&&(!chapters[i+1]||video.currentTime<chapters[i+1][0]/30))));
+video.ontimeupdate=()=>rows.forEach((b,i)=>b.setAttribute('aria-current',String(!short&&video.currentTime>=chapters[i][0]/30&&(!chapters[i+1]||video.currentTime<chapters[i+1][0]/30))));
 </script>
 </body>
 </html>

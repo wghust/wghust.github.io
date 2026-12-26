@@ -4,17 +4,28 @@
 
 | 时间 | 内容 | X 原帖 |
 |---|---|---|
-| 00:00 | 开场 · 盯住白狼的耳朵 | [@AravSrinivas](https://x.com/AravSrinivas/status/2136510272278008137) |
-| 00:07 | 小王出场 | 虚拟主持人 |
-| 00:13 | 北极狼 · 近 500 万根毛发 | [@AravSrinivas](https://x.com/AravSrinivas/status/2136510272278008137) |
-| 00:22 | 机器人 · 脚跟离地前后对照 | [@op7418](https://x.com/op7418/status/2136314128528740462) |
-| 00:33 | 旧金山花街 · 浏览器滑板游戏 | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2136478641848463818) |
-| 00:42 | 米兰公寓 · 艾柯的藏书室 | [@emollick](https://x.com/emollick/status/2136522121220120739) |
-| 00:50 | 阿波罗 8 号 · 照片中的疑似核试验闪光 | [@JChengWSJ](https://x.com/JChengWSJ/status/2136348968720154891) |
-| 01:00 | Claude · 误判风险后改动训练数据 | [@_sholtodouglas](https://x.com/_sholtodouglas/status/2136543791209455758) |
-| 01:09 | SpaceX · 22 万块显卡如何保持通信 | [@elonmusk](https://x.com/elonmusk/status/2136508265571721228)、[@elonmusk](https://x.com/elonmusk/status/2136553813024854368) |
-| 01:21 | Grok Bot · 游戏录像后期处理 | [@elonmusk](https://x.com/elonmusk/status/2136251151515300060)、[@elonmusk](https://x.com/elonmusk/status/2136252695493132309) |
-| 01:28 | 回到雪林 · 镜头拉远 | [@AravSrinivas](https://x.com/AravSrinivas/status/2136510272278008137) |
+| 00:00 | 开场 · 白狼甩水，小狼躲不及 | [@AravSrinivas](https://x.com/AravSrinivas/status/2136510272278008137) |
+| 00:05 | 小王出场 | 根据用户提供的卡通人物绘制 |
+| 00:12 | 北极狼 · 近 500 万根毛发 | [@AravSrinivas](https://x.com/AravSrinivas/status/2136510272278008137) |
+| 00:20 | 机器人 · 脚跟离地前后对照 | [@op7418](https://x.com/op7418/status/2136314128528740462) |
+| 00:31 | 旧金山花街 · 浏览器滑板游戏 | [@higgsfield_ai](https://x.com/higgsfield_ai/status/2136478641848463818) |
+| 00:41 | 米兰公寓 · 艾柯的藏书室 | [@emollick](https://x.com/emollick/status/2136522121220120739) |
+| 00:51 | 阿波罗 8 号 · 照片中的疑似核试验闪光 | [@JChengWSJ](https://x.com/JChengWSJ/status/2136348968720154891) |
+| 01:04 | Claude · 误判风险后改动训练数据 | [@_sholtodouglas](https://x.com/_sholtodouglas/status/2136543791209455758) |
+| 01:15 | SpaceX · 22 万块显卡如何保持通信 | [@elonmusk](https://x.com/elonmusk/status/2136508265571721228)、[@elonmusk](https://x.com/elonmusk/status/2136553813024854368) |
+| 01:30 | Grok Bot · 游戏录像后期处理 | [@elonmusk](https://x.com/elonmusk/status/2136251151515300060)、[@elonmusk](https://x.com/elonmusk/status/2136252695493132309) |
+| 01:38 | 回到雪林 · 小王托起水晶球 | [@AravSrinivas](https://x.com/AravSrinivas/status/2136510272278008137) |
+
+## 主播出镜
+
+| 时间 | 画面 |
+|---|---|
+| 00:05 | 正面挥手，让观众猜雪林有多大 |
+| 00:22 | 侧身指向机器人脚跟的对比画面 |
+| 00:51 | 双手拿起照片，低头看细节 |
+| 01:04 | 侧脸托腮，追问 AI 看走眼怎么办 |
+| 01:22 | 摊开双手，解释星链团队提供的网络软件 |
+| 01:44 | 伸手托起水晶球，回应开场 |
 
 ## 编辑说明
 
