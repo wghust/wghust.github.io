@@ -15,7 +15,15 @@ nav{gap:6px;margin:18px 0}a{color:#c2dbca;text-decoration:none;font-weight:600;f
 nav a[aria-current],nav a:hover{background:#bcf4c7;color:#07352c}
 h1{font-size:clamp(19px,3vw,28px);margin:0;line-height:1.35}
 video{display:block;width:100%;border-radius:12px;background:#031612;aspect-ratio:16/9}
-.assets{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(385px,1fr);gap:38px;margin:20px 0}
+.assets{display:grid;grid-template-columns:1fr 1fr;gap:18px 35px;margin:20px 0}
+.assets>.row:first-child{grid-column:1/-1;border-bottom:1px solid #31574d;padding-bottom:16px}
+.portrait .thumbnail img{width:78px;height:auto}
+.portrait .thumbnail{border:1px solid #50756a}
+.portrait .cover-info h2{color:#ffda73}
+@media(max-width:830px){.portrait .thumbnail img{width:68px}.assets .row.portrait{padding-top:0;border:0}}
+@media(max-width:390px){.portrait .thumbnail img{width:56px}}
+@media(max-width:355px){.portrait .thumbnail img{width:47px}.assets .portrait .download{padding:11px 7px;gap:2px}}
+
 .row{gap:8px}
 .cover-info{display:flex;align-items:center;gap:14px}
 .cover-info h2{font-size:18px;color:#fff4dd}
@@ -55,16 +63,23 @@ p{margin:8px 0 0;user-select:text;-webkit-user-select:text;line-height:1.75;over
 </style></head>
 <body><main>
 <header><strong>斯塔克建造日记</strong><time datetime="2026-12-30">2026.12.30</time></header>
-<nav aria-label="切换合辑"><a href="index.html?v=cover5" aria-current="page">热门 AI 案例</a><a href="news.html?v=cover5">AI 热点速读</a></nav>
+<nav aria-label="切换合辑"><a href="index.html?v=portrait6" aria-current="page">热门 AI 案例</a><a href="news.html?v=portrait6">AI 热点速读</a></nav>
 <video controls playsinline preload="metadata" poster="cases.jpg" src="cases.mp4?v=mix2" aria-label="X 上的热门 AI 案例"></video>
 <div class="assets"><div class="row"><div><h1>X 上的热门 AI 案例</h1><small>01:42 · 720p · MP4 · 33.7 MB</small></div>
 <a class="download" href="cases.mp4?v=mix2" download="2026.12.30 X 上的热门 AI 案例 720p.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载视频</a></div>
-<section class="row cover-row" aria-label="视频封面">
+<section class="row cover-row portrait" aria-label="抖音竖版封面">
 <div class="cover-info">
-<a class="thumbnail" href="cases-cover.jpg" target="_blank" rel="noopener" aria-label="查看高清封面（在新标签页打开）"><img src="cases-cover.jpg" width="1920" height="1080" alt="X 上的热门 AI 案例视频封面"></a>
-<div><h2>视频封面</h2><small>1920 × 1080 · JPG</small></div>
+<a class="thumbnail" href="cases-douyin.png" target="_blank" rel="noopener" aria-label="查看抖音竖版封面（在新标签页打开）"><img src="cases-douyin.png" width="1086" height="1448" alt="X 上的热门 AI 案例抖音竖版封面"></a>
+<div><h2>抖音竖版</h2><small>3∶4 · PNG</small></div>
 </div>
-<a class="download" href="cases-cover.jpg" download="2026.12.30 X 上的热门 AI 案例 封面.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载封面</a>
+<a class="download" href="cases-douyin.png" download="2026.12.30 X 上的热门 AI 案例 抖音竖版封面.png"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载抖音竖版</a>
+</section>
+<section class="row cover-row" aria-label="横版封面">
+<div class="cover-info">
+<a class="thumbnail" href="cases-cover.jpg" target="_blank" rel="noopener" aria-label="查看横版封面（在新标签页打开）"><img src="cases-cover.jpg" width="1920" height="1080" alt="X 上的热门 AI 案例横版封面"></a>
+<div><h2>横版封面</h2><small>1920 × 1080 · JPG</small></div>
+</div>
+<a class="download" href="cases-cover.jpg" download="2026.12.30 X 上的热门 AI 案例 封面.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载横版</a>
 </section></div>
 <div class="grid">
 <section aria-label="发布文案">
