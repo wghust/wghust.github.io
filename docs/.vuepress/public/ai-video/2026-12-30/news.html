@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>X 上的 AI 热点速读 · 2026.12.30</title><meta name="theme-color" content="#082d27">
+<style>
+*{box-sizing:border-box}body{background:#082d27;color:#fff4dd;font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;margin:0}
+main{width:min(94%,980px);margin:0 auto;padding:22px 0 46px}
+header,nav,.row,button{display:flex;align-items:center}header,.row{justify-content:space-between}
+header{border-bottom:1px solid #386157;padding:0 0 16px}strong{letter-spacing:.02em}
+strong:before{display:inline-block;content:"";border-left:13px solid #ff7446;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-right:10px;vertical-align:-2px}
+time,small,button span{font:14px ui-monospace,Menlo,monospace;color:#c2dbca}
+nav{gap:6px;margin:18px 0}a{color:#c2dbca;text-decoration:none;font-weight:600;font-size:15px;padding:8px 16px;border-radius:30px}
+a[aria-current],a:hover{background:#bcf4c7;color:#07352c}h1{font-size:clamp(20px,4.2vw,32px);margin:0;line-height:1.4}
+video{display:block;width:100%;border-radius:12px;background:#031612;aspect-ratio:16/9}
+.row{margin:20px 0 14px}button{gap:16px;height:53px;width:100%;text-align:left;font:inherit;color:#fff4dd;background:none;border:0;border-top:1px solid #31574d;cursor:pointer;padding:0 5px}
+button span{color:#aedfc3}button:after{content:"▶";margin-left:auto;font-size:11px;opacity:.55}
+button[aria-current],button:hover{color:#c4f9cc;background:#114237}button[aria-current] span,button[aria-current]:after{color:#ff8a64}
+@media(max-width:560px){main{padding-top:16px;width:92%}button{font-size:14px;padding:0 2px;gap:10px}button span,small{font-size:12px}header{font-size:15px}a{font-size:14px;padding:7px 14px}.row{margin:17px 0 12px}}
+</style></head>
+<body><main><header><strong>斯塔克建造日记</strong><time datetime="2026-12-30">2026.12.30</time></header>
+<nav aria-label="切换合辑"><a href="index.html">热门 AI 案例</a><a href="news.html" aria-current="page">AI 热点速读</a></nav>
+<video controls playsinline preload="metadata" poster="news.jpg" src="news.mp4" aria-label="X 上的 AI 热点速读"></video>
+<div class="row"><h1>X 上的 AI 热点速读</h1><small>05:47 · 720p</small></div>
+<section aria-label="章节跳转"><button data-time="0.0000"><span>00:00</span>片头</button><button data-time="3.8000"><span>00:04</span>伸个懒腰，AI 外教猜出单词</button><button data-time="257.1000"><span>04:17</span>用 Codex 制作虚拟世界的音效</button><button data-time="319.7667"><span>05:20</span>MAGI-2 Pro 人物与纹理对比</button><button data-time="343.6667"><span>05:44</span>片尾 · 点点关注</button></section>
+</main>
+<script>
+const video=document.querySelector('video'),chapters=Array.from(document.querySelectorAll('button'));
+function highlight(){let current=chapters.filter(b=>Number(b.dataset.time)<=video.currentTime+.01).pop();for(let b of chapters){if(b===current)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')}}
+for(const b of chapters)b.onclick=()=>{video.currentTime=+b.dataset.time;video.play().catch(()=>{});if(video.getBoundingClientRect().top<0)video.scrollIntoView({block:'center'})};
+video.ontimeupdate=highlight;highlight();
+</script></body></html>
