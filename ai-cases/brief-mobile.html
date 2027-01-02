@@ -1,0 +1,77 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>手柄迟迟没到，他用 AI 把手影做成了桥</title><meta name="description" content="小人走到断崖边，你滚一下鼠标滚轮，放大手影，就能送他过去。换到雪场，还能试试从山顶一路滑到底，看自己一跤没摔，转弯能拿几分。">
+<style>*{box-sizing:border-box}body{margin:0;background:#f3f5f5;color:#171c20;font:17px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:576px;margin:auto;padding:30px 24px 42px;background:white}
+header{padding-bottom:19px;border-bottom:2px solid #1a2422}
+h1{font-size:27px;line-height:1.34;margin:0 0 10px;letter-spacing:.01em}
+.meta{display:flex;justify-content:space-between;font-size:14px;color:#70817b}
+.meta span{color:#435c7d;font-weight:500}
+section{margin:23px 0 34px}
+section:last-child{margin-bottom:0}
+p{margin:0 0 13px;font-size:18px;letter-spacing:.02em;line-height:1.65;text-wrap:pretty}
+b{font-weight:650;background:linear-gradient(transparent 69%,#c8efe0 0)}
+a{color:#425f7a;text-decoration:none}a:hover{text-decoration:underline}
+.num{color:#057257;font:700 15px/1.5 ui-monospace,Menlo,monospace;display:inline-block;margin-right:9px;letter-spacing:-.02em}
+figure{margin:0;border:1px solid #d7dfe4;border-radius:15px;padding:13px}
+.shot{display:block;margin-bottom:12px}
+img,video{display:block;width:100%;height:auto}
+.chart{border-radius:9px}
+.play{position:relative;border-radius:10px;overflow:hidden;background:#181818}
+video{aspect-ratio:16/9}
+button{position:absolute;inset:0;display:grid;width:100%;height:100%;place-items:center;cursor:pointer;padding:0;border:none;background:linear-gradient(0deg,#0003,transparent 30%)}
+button svg{width:48px;filter:drop-shadow(0 1px 4px #0002)}
+button span{position:absolute;bottom:8px;right:8px;background:#101014b5;color:white;font:500 12px/20px -apple-system,sans-serif;border-radius:5px;padding:0 6px;font-variant-numeric:tabular-nums}
+summary{color:#435e79;font-size:14px;cursor:pointer;padding:10px 0 0}
+details[open] summary{padding-bottom:10px}
+details a{display:block;font-size:13px;margin-top:6px}
+@media(max-width:600px){main{padding:23px 18px 32px}h1{font-size:25px}section{margin:20px 0 30px}figure{padding:11px}p{font-size:17px}}
+
+.play video{aspect-ratio:auto;max-height:70vh}.play+.play,.chart+.play{margin-top:12px}
+.meta{flex-wrap:wrap}.period{font-size:13px;color:#526f66;margin-top:4px}
+header h1{overflow-wrap:anywhere;text-wrap:balance}
+.column{font-size:13px;color:#057257;font-weight:600;margin-bottom:8px}
+body{background:#efeee9;color:#192d28}
+main{max-width:652px;padding:0 32px 32px;overflow-wrap:anywhere}
+header{border:0;padding:0}
+.cover{width:calc(100% + 64px);max-width:none;margin:0 -32px}
+header h1{margin:18px 0 0;font-size:clamp(22px,6vw,29px);line-height:1.4;text-wrap:balance;color:#122e26}
+.byline{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between;padding:13px 0 14px;border-bottom:1px solid #dce5df;color:#576d65;font:13px/1.6 -apple-system,'PingFang SC',sans-serif;font-variant-numeric:tabular-nums}
+section{margin:0;padding:30px 0 32px}
+section+section{border-top:1px solid #d5e1da}
+h2{font-size:clamp(20px,5.5vw,25px);line-height:1.44;letter-spacing:-.025em;margin:0 0 12px;color:#122e26;text-wrap:balance}
+.num{font-size:.83em;color:#087157;margin-right:.58em;letter-spacing:0}
+section>p,section>p.prose{font-size:17px;line-height:1.85;letter-spacing:.01em;margin:0 0 14px;color:#233730}
+section>p b{background:linear-gradient(transparent 62%,#c6ecdd 62%);font-weight:600}
+section>p a,figure p a{color:#006a54;text-decoration:underline;text-underline-offset:3px}
+.screen{margin:16px 0}
+.play{border-radius:10px}
+.play video{height:auto;display:block;width:100%}
+.cue{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.cue button{position:static;width:auto;height:auto;border:1px solid #cae1d7;border-radius:7px;display:inline-flex;align-items:center;gap:7px;color:#145947;background:#f1f9f5;font:600 14px/1.5 -apple-system,'PingFang SC',sans-serif;padding:9px 13px;min-height:42px}
+.cue button:hover,.cue button:focus-visible{background:#d8efe5}
+.cue time{font:600 13px ui-monospace,monospace;color:#00705a}
+figure{border:none;border-radius:0;background:none;margin:16px 0 0;padding:0}
+figure .chart{margin:0;border-radius:10px}
+figure .screen{margin:0 0 10px}
+figcaption{color:#62776c;font-size:13px;line-height:1.65;margin:9px 0 0}
+figcaption a{color:#46685b;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){
+ main{padding:0 20px 10px}.cover{width:calc(100% + 40px);margin:0 -20px}
+ section{padding:23px 0 26px}.byline{font-size:12px;padding:10px 0}
+ .cue button{flex:1;padding:8px 6px;justify-content:center}
+}
+.enddate{text-align:center;letter-spacing:.08em;color:#5e7269;font-size:12px;padding-bottom:12px}
+
+.cue button,.cue time{white-space:nowrap}
+@media(max-width:600px){.cue button{flex:1 1 0;flex-direction:column;gap:2px;padding:7px 2px}header h1{text-wrap:balance;letter-spacing:-.015em}}
+</style><main><header><img class="cover" src="assets/91d995c328200b2cc83bf2d3.png" alt="X 上的热门 AI 案例　2027.01.02"><h1>手柄迟迟没到，他用 AI 把手影做成了桥</h1><div class="byline"><span>斯塔克建造日记</span><span>北京时间 01.01 08:00 – 01.02 08:00</span></div></header><section><h2><span class="num">01</span>伸出两根手指，接住赶路的皮影小人</h2><p>小人走到断崖边。你把手往前一伸，等指尖的影子搭上对岸，他就踩着你的手指走了过去。等到一队人挤在渡口，光伸手还不够，得<b>用手影托起船上的木板</b>，给大伙儿铺条路。</p><p style="margin:0 0 12px;font-size:17px;line-height:1.75;word-break:break-word">Wenzel Tian 等不到 PICO 手柄发货，索性用 Opus 5.6 做了这款<a style="color:#366789" href="https://palmbridge.jimmytian.games/">《借影》</a>。戴上 PICO Space Pro，头显会跟着你的手势挪动影子。用电脑也能玩，点“我没有头显”，再选“用鼠标试玩”，滚一下滚轮就能把手影放大。</p><figure><div class="screen"><div class="play"><video controls playsinline preload="metadata" poster="assets/ed8f8e1854923f6cb5dd63ec.jpg" src="assets/9a1322707161fb471d7d829c.mp4"></video></div><div class="cue"><button type="button" data-seek="7"><time>00:07</time>手影搭桥</button><button type="button" data-seek="22"><time>00:22</time>托起木板</button><button type="button" data-seek="37"><time>00:37</time>提灯照路</button></div></div><figcaption>来源　<a href="https://x.com/WenzelTian/status/2138941936639873398">X @WenzelTian ↗</a></figcaption></figure></section><section><h2><span class="num">02</span>拖一下滑块，桌面机器人拆成 21 组零件</h2><p>拖一下滑块，桌面机器人 StackChan 的笑脸往前移，屏幕、主板和后壳依次拉开。切到线稿，沿着标注就能找到<b>负责转头的双轴支架</b>。</p><p style="margin:0 0 12px;font-size:17px;line-height:1.75;word-break:break-word">给装了 <a style="color:#366789" href="https://github.com/JosssphZhou/unbolt">Unbolt</a> 的 AI 助手发一张产品照，它会去找厂商图纸、电路板照片和拆机资料，再拼出能转动的模型。点开 Info 还能查出处。按作者的标注，10 组用了官方图纸，1 组参考了相近机型，另外 10 组的形状是推算出来的。</p><figure><div class="screen"><div class="play"><video controls playsinline preload="metadata" poster="assets/27e4e17539fa85882ecd446d.jpg" src="assets/85467aa602098387d628a1d0.mp4"></video></div><div class="cue"><button type="button" data-seek="7"><time>00:07</time>拉开外壳</button><button type="button" data-seek="10"><time>00:10</time>线稿标注</button><button type="button" data-seek="13"><time>00:13</time>放大主板</button></div></div><figcaption>来源　<a href="https://x.com/openmys/status/2139056474097885382">X @openmys ↗</a></figcaption></figure></section><section><h2><span class="num">03</span>让电脑往下翻页，顺便改口叫你董事长</h2><p>Kin 让电脑打开浏览器，翻到软件的安装说明。接着他临时定了条规矩，以后回话得叫他董事长。<b>屏幕上立刻回了一句“遵命董事长”</b>。</p><p style="margin:0 0 12px;font-size:17px;line-height:1.75;word-break:break-word">这是 <a style="color:#366789" href="https://github.com/KinGao294/voicedive">VoiceDive</a> 刚推出的 Windows 试用版。按住 Q 点一下空格，就能开口让 AI 帮你点鼠标、敲键盘。试用版安装包还没签名，想看它怎么操作，可以先看下面这段 15 秒的录屏。</p><figure><div class="screen"><div class="play"><video controls playsinline preload="metadata" poster="assets/fbc9e62f59cd846d89afd9ad.jpg" src="assets/0ae73a939bd325c88009984a.mp4"></video></div><div class="cue"><button type="button" data-seek="5"><time>00:05</time>打开浏览器</button><button type="button" data-seek="7"><time>00:07</time>安装说明</button><button type="button" data-seek="11"><time>00:11</time>改口回话</button></div></div><figcaption>来源　<a href="https://x.com/KinGao476942/status/2138997074670895404">X @KinGao476942 ↗</a></figcaption></figure></section><section><h2><span class="num">04</span>把滑了几十年的雪山，搬进浏览器</h2><p>从 KT-22 山顶滑下去，护目镜里只看得到脚下的陡坡和迎面而来的树。换到身后看，才知道自己拐了多大的弯。片尾那趟速降<b>全程没摔，转弯却只拿了 3 分</b>。</p><p style="margin:0 0 12px;font-size:17px;line-height:1.75;word-break:break-word">据 Nick Atkins 介绍，他拿出多年拍的雪场照片，用测绘数据还原山坡，再让 Claude 和 Codex 把滑雪笔记写成代码。打开<a style="color:#366789" href="https://palisades.slippytoad.com/">雪场模拟器</a>就能选山。仔细看上坡时的脚步，坡度一大，滑雪者会把双板横过来，一步步往上挪。</p><figure><div class="screen"><div class="play"><video controls playsinline preload="metadata" poster="assets/ba5f61312623ee71dd71ea18.jpg" src="assets/a72363f6ebcfae597124c5db.mp4"></video></div><div class="cue"><button type="button" data-seek="5"><time>00:05</time>山顶俯瞰</button><button type="button" data-seek="22"><time>00:22</time>雪镜视角</button><button type="button" data-seek="47"><time>00:47</time>速降成绩</button></div></div><figcaption>来源　<a href="https://x.com/slippytoad/status/2138905106229981570">X @slippytoad ↗</a></figcaption></figure></section><div class="enddate">2027.01.02　X 上的热门 AI 案例</div><script>document.querySelectorAll('button[data-seek]').forEach(button => {
+  button.addEventListener('click', async () => {
+    const video = button.closest('.screen').querySelector('video');
+    video.currentTime = Number(button.dataset.seek);
+    try { await video.play(); } catch { video.focus(); }
+  });
+});
+</script></main><script>const vs=[...document.querySelectorAll("video")];
+for(const v of vs)v.onplay=()=>vs.forEach(w=>{if(w!==v)w.pause()});
+</script></html>
+<!-- ai-cases edition 2027-01-02 -->

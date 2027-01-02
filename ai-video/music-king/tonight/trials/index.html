@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#0d1018"><title>今晚唔赶 · 梁启舟原声试拍</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#fff9ec;--gold:#edd09a;--dim:#b5b8c5;--edge:#ffffff20}
+body{margin:0;background:radial-gradient(700px 500px at 5% 0%,#34242285,transparent),radial-gradient(620px 500px at 94% 42%,#17294590,transparent),#0d1018;color:var(--paper);font:15px/1.6 system-ui,-apple-system,"PingFang SC",sans-serif;min-height:100vh}
+main{width:min(94vw,960px);margin:auto;padding:22px 0 42px}
+header,nav,.bar,.controls,footer,.logo{display:flex;align-items:center;gap:12px}
+header,.bar,footer{justify-content:space-between}
+header{padding-bottom:15px;border-bottom:1px solid var(--edge)}
+.logo,h1,.track strong{font-family:"Songti SC",STSong,serif}
+.logo{font-weight:600;color:var(--gold);font-size:19px;letter-spacing:.1em}
+small,footer,.time{font-size:13px;color:var(--dim)}
+h1{font-size:clamp(28px,4.5vw,42px);line-height:1.2;font-weight:600;margin:20px 0 17px;letter-spacing:.04em}
+h1 span{font:15px system-ui;color:var(--gold);letter-spacing:.1em;margin-left:14px;white-space:nowrap}
+button,a{font:inherit;color:inherit;cursor:pointer;background:none;border:1px solid var(--edge);border-radius:6px;padding:7px 12px;text-decoration:none}
+button:hover,a:hover,button[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:#edd09a0c}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+nav{margin-bottom:14px}
+.track{flex:1;text-align:left;padding:12px 17px;display:flex;flex-direction:column;gap:3px}
+.track strong{font-weight:500;font-size:20px}
+.track small{font-variant-numeric:tabular-nums;letter-spacing:.04em}
+video{display:block;width:100%;aspect-ratio:854 / 480;background:#040508;border-radius:5px}
+.bar{margin:15px 0 14px;flex-wrap:wrap}
+.controls{gap:8px}
+.time{margin-left:6px;font-variant-numeric:tabular-nums}
+a{color:var(--gold)}
+p{margin:10px 0 22px;color:#d4d5de}
+footer{padding-top:14px;border-top:1px solid var(--edge);flex-wrap:wrap}
+@media(max-width:630px){main{width:94%;padding:15px 0}.logo{font-size:16px;gap:8px}.logo svg{width:28px}header{padding-bottom:10px}small,footer,.time{font-size:11px}h1{margin:16px 0}h1 span{font-size:13px}.track{padding:9px;gap:4px}nav{gap:7px}.track strong{font-size:15px;line-height:1.4}.controls{gap:5px}.bar,footer{gap:7px}button,a{font-size:13px;padding:6px 9px}.time{margin:0}p{font-size:14px}footer{display:block}footer span{display:block}}
+</style></head>
+<body><main>
+<header><div class="logo"><svg aria-hidden="true" width="33" viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9 6L20 3l8 12 9-6-4 15H7zM8 29h24"/></svg>谁是音乐之王</div><small>梁启舟　/　原声试拍</small></header>
+<h1>今晚唔赶<span>演唱近景</span></h1>
+<nav aria-label="选择试拍片段">
+<button class="track" data-k="R02" aria-pressed="true"><small>01　粤语 · 5 秒</small><strong>今晚唔赶，陪你行慢啲</strong></button>
+<button class="track" data-k="R04" aria-pressed="false"><small>02　英文 · 4 秒</small><strong lang="en">Stay a little longer</strong></button>
+</nav>
+<video id="v" src="R02.mp4" playsinline controls preload="auto" loop aria-label="原速试拍视频"></video>
+<div class="bar"><div class="controls"><button id="again">重播</button><button id="slow" aria-pressed="false">半速</button><button id="loop" aria-pressed="true">循环</button><output class="time" id="time">0.00 s</output></div><a id="down" href="R02.mp4" download="今晚唔赶-粤语试拍.mp4">下载本段 ↓</a></div>
+<p id="note">留意「唔」的闭唇、「陪」的起音，以及「慢啲」的收尾。</p>
+<footer><span>LibTV HappyWan · 480P · AI 虚构节目</span><span>保留生成原帧，配回原唱。片头片尾含相邻乐句。</span></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id),v=$('v'),tracks=[...document.querySelectorAll('.track')];
+let rate=1,k='R02';
+function play(){v.play().catch(()=>{})}
+function select(key,autoplay){
+ const en=key==='R04';
+ tracks.forEach(b=>b.setAttribute('aria-pressed',String(key===b.dataset.k)));
+ if(k!==key){v.src=key+'.mp4';k=key}else v.currentTime=0;
+ v.defaultPlaybackRate=rate;v.playbackRate=rate;
+ $('down').href=k+'.mp4';$('down').download='今晚唔赶-'+(en?'英文':'粤语')+'试拍.mp4';
+ $('note').textContent=en?'留意 Stay 的起音、a little 的过渡和 longer 的长音。':'留意「唔」的闭唇、「陪」的起音，以及「慢啲」的收尾。';
+ if(autoplay)play()
+}
+tracks.forEach(b=>b.onclick=()=>{select(b.dataset.k,true);history.replaceState(null,'','#'+k)});
+$('again').onclick=()=>{v.currentTime=0;play()};
+$('slow').onclick=()=>{rate=rate===1?0.5:1;v.defaultPlaybackRate=rate;v.playbackRate=rate;$('slow').setAttribute('aria-pressed',String(rate===0.5))};
+$('loop').onclick=()=>{v.loop=!v.loop;$('loop').setAttribute('aria-pressed',String(v.loop))};
+v.ontimeupdate=()=>{$('time').textContent=v.currentTime.toFixed(2)+' s'};
+if(location.hash==='#R04')select('R04',false);
+</script></body></html>

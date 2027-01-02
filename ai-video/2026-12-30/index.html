@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>X 上的热门 AI 案例 · 2026.12.30</title>
+<meta name="theme-color" content="#082d27"><meta name="description" content="刚开始盯着电脑看了半天，愣是没找着车。镜头往桌上一凑，才看见小黄车正拐弯。街上车来车往，高架上还跑着列车。作者说，他用 AI 做的这款游戏，总共才 750 KB。">
+<style>
+*{box-sizing:border-box}
+body{background:#082d27;color:#fff4dd;font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;margin:0}
+main{width:min(94%,980px);margin:auto;padding:22px 0 46px}
+header,nav,.row,.copyrow,button,.download{display:flex;align-items:center}
+header,.row,.copyrow{justify-content:space-between}
+header{border-bottom:1px solid #386157;padding:0 0 16px}strong{letter-spacing:.02em}
+strong:before{display:inline-block;content:"";border-left:13px solid #ff7446;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-right:10px;vertical-align:-2px}
+time,small,.chapter span{font:14px ui-monospace,Menlo,monospace;color:#c2dbca}
+nav{gap:6px;margin:18px 0}a{color:#c2dbca;text-decoration:none;font-weight:600;font-size:15px;padding:8px 16px;border-radius:30px}
+nav a[aria-current],nav a:hover{background:#bcf4c7;color:#07352c}
+h1{font-size:clamp(19px,3vw,28px);margin:0;line-height:1.35}
+video{display:block;width:100%;border-radius:12px;background:#031612;aspect-ratio:16/9}
+.assets{display:grid;grid-template-columns:1fr 1fr;gap:18px 35px;margin:20px 0}
+.assets>.row:first-child{grid-column:1/-1;border-bottom:1px solid #31574d;padding-bottom:16px}
+.portrait .thumbnail img{width:78px;height:auto}
+.portrait .thumbnail{border:1px solid #50756a}
+.portrait .cover-info h2{color:#ffda73}
+@media(max-width:830px){.portrait .thumbnail img{width:68px}.assets .row.portrait{padding-top:0;border:0}}
+@media(max-width:390px){.portrait .thumbnail img{width:56px}}
+@media(max-width:355px){.portrait .thumbnail img{width:47px}.assets .portrait .download{padding:11px 7px;gap:2px}}
+
+.row{gap:8px}
+.cover-info{display:flex;align-items:center;gap:14px}
+.cover-info h2{font-size:18px;color:#fff4dd}
+.thumbnail{display:block;padding:0;border-radius:7px;overflow:hidden;flex:none}
+.thumbnail img{width:120px;display:block;height:auto}
+.cover-row .download{color:#bcf4c7;background:#174c41;box-shadow:inset 0 0 0 1px #49816b}
+.cover-row .download:is(:hover,:active){color:#07352c;background:#d4f7cf}
+@media(max-width:970px){.thumbnail img{width:100px}.cover-info{gap:10px}}
+@media(max-width:830px){.assets{grid-template-columns:1fr;gap:14px;margin:16px 0}.cover-row{border-top:1px solid #31574d;padding-top:14px}}
+@media(max-width:560px){.cover-info h2{font-size:16px}.thumbnail img{width:90px}}
+@media(max-width:390px){.cover-info{gap:8px}.thumbnail img{width:76px}.cover-info small{font-size:11px}}
+@media(max-width:355px){.thumbnail img{width:66px}.cover-info small{font-size:10px}}
+.download{flex:none;gap:8px;padding:12px 19px;background:#bcf4c7;color:#062e27;font-size:16px}
+.download:hover,.download:active{background:#e0fadd}
+svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
+.grid{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(385px,1fr);gap:38px;border-top:1px solid #386157;padding-top:14px}
+button{font:inherit;background:none;cursor:pointer;border:0;color:inherit;padding:0}
+h2{margin:0;color:#b6dfc9;font-size:15px;font-weight:600}
+.copyrow,.chapters h2{min-height:44px}
+.copy{font-size:14px;font-weight:600;gap:6px;justify-content:center;min-height:38px;padding:0 12px;border-radius:20px;background:#184e42;color:#c5f5ce;border:1px solid #317061}
+.copy:hover,.copy:active,.copy.done{background:#bff3c9;color:#07352c}
+.copy.done svg{display:none}
+p{margin:8px 0 0;user-select:text;-webkit-user-select:text;line-height:1.75;overflow-wrap:anywhere}
+#title{text-wrap:balance;font-size:20px;line-height:1.52;font-weight:600}
+#description{text-wrap:pretty;color:#ecf2dc}
+.field+.field{border-top:1px solid #31574d;padding-top:11px;margin-top:16px}
+.chapter{gap:15px;min-height:51px;width:100%;text-align:left;border-top:1px solid #31574d;padding:8px 5px;font-size:15px}
+.chapter span{color:#aedfc3}.chapter:after{content:"▶";margin-left:auto;font-size:11px;opacity:.55}
+.chapter[aria-current],.chapter:hover{color:#c4f9cc;background:#114237}
+.chapter[aria-current] span,.chapter[aria-current]:after{color:#ff8a64}
+:focus-visible{outline:3px solid #ff995e;outline-offset:3px}
+#notice{position:fixed;bottom:max(22px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);border-radius:12px;background:#fff4dd;color:#08332b;box-shadow:0 4px 20px #001b1670;padding:11px 18px;max-width:90vw;width:max-content;font-size:15px;font-weight:600;pointer-events:none}
+#notice:empty{display:none}
+@media(max-width:830px){.grid{grid-template-columns:1fr;gap:16px}.chapters{border-top:1px solid #31574d;padding-top:7px}}
+@media(max-width:560px){main{padding-top:16px;width:92%}.chapter{font-size:14px;padding:8px 2px;gap:10px}.chapter span,small{font-size:12px}header{font-size:15px}nav{margin:14px 0}a{font-size:14px;padding:7px 14px}.download{font-size:14px;padding:12px 15px;gap:6px}#title{font-size:18px}.grid{padding-top:10px}.copy{min-height:40px}}
+@media(max-width:355px){.download{padding:11px 10px;font-size:13px}h1{font-size:17px}small{font-size:11px}}
+</style></head>
+<body><main>
+<header><strong>斯塔克建造日记</strong><time datetime="2026-12-30">2026.12.30</time></header>
+<nav aria-label="切换合辑"><a href="index.html?v=portrait6" aria-current="page">热门 AI 案例</a><a href="news.html?v=portrait6">AI 热点速读</a></nav>
+<video controls playsinline preload="metadata" poster="cases.jpg" src="cases.mp4?v=mix2" aria-label="X 上的热门 AI 案例"></video>
+<div class="assets"><div class="row"><div><h1>X 上的热门 AI 案例</h1><small>01:42 · 720p · MP4 · 33.7 MB</small></div>
+<a class="download" href="cases.mp4?v=mix2" download="2026.12.30 X 上的热门 AI 案例 720p.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载视频</a></div>
+<section class="row cover-row portrait" aria-label="抖音竖版封面">
+<div class="cover-info">
+<a class="thumbnail" href="cases-douyin.png" target="_blank" rel="noopener" aria-label="查看抖音竖版封面（在新标签页打开）"><img src="cases-douyin.png" width="1086" height="1448" alt="X 上的热门 AI 案例抖音竖版封面"></a>
+<div><h2>抖音竖版</h2><small>3∶4 · PNG</small></div>
+</div>
+<a class="download" href="cases-douyin.png" download="2026.12.30 X 上的热门 AI 案例 抖音竖版封面.png"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载抖音竖版</a>
+</section>
+<section class="row cover-row" aria-label="横版封面">
+<div class="cover-info">
+<a class="thumbnail" href="cases-cover.jpg" target="_blank" rel="noopener" aria-label="查看横版封面（在新标签页打开）"><img src="cases-cover.jpg" width="1920" height="1080" alt="X 上的热门 AI 案例横版封面"></a>
+<div><h2>横版封面</h2><small>1920 × 1080 · JPG</small></div>
+</div>
+<a class="download" href="cases-cover.jpg" download="2026.12.30 X 上的热门 AI 案例 封面.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载横版</a>
+</section></div>
+<div class="grid">
+<section aria-label="发布文案">
+<div class="field"><div class="copyrow"><h2>视频标题</h2><button class="copy" data-copy="title"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></svg><span>复制标题</span></button></div><p id="title">屏幕只有表盘那么大，小黄车能跑遍四个街区</p></div>
+<div class="field"><div class="copyrow"><h2>视频描述</h2><button class="copy" data-copy="description"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></svg><span>复制描述</span></button></div><p id="description">刚开始盯着电脑看了半天，愣是没找着车。镜头往桌上一凑，才看见小黄车正拐弯。街上车来车往，高架上还跑着列车。作者说，他用 AI 做的这款游戏，总共才 750 KB。</p></div>
+</section>
+<section class="chapters" aria-label="章节跳转"><h2>视频章节</h2><button class="chapter" data-time="0.0000"><span>00:00</span>片头</button><button class="chapter" data-time="3.8000"><span>00:04</span>小圆屏上开车逛街</button><button class="chapter" data-time="47.6667"><span>00:48</span>按一下领夹麦，就能把话发给 AI</button><button class="chapter" data-time="65.5667"><span>01:06</span>按下“撤销”，纸条就往回卷</button><button class="chapter" data-time="98.4667"><span>01:38</span>片尾 · 点点关注</button></section>
+</div>
+</main>
+<div id="notice" role="status" aria-live="polite"></div>
+<script>
+const video=document.querySelector('video'),chapters=Array.from(document.querySelectorAll('.chapter'));
+function highlight(){
+ const current=chapters.filter(b=>Number(b.dataset.time)<=video.currentTime+.01).pop();
+ for(const b of chapters){if(b===current)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')}
+}
+for(const b of chapters)b.onclick=()=>{
+ video.currentTime=+b.dataset.time;
+ video.play().catch(()=>{});
+ if(video.getBoundingClientRect().top<0)video.scrollIntoView({block:'center'});
+};
+video.ontimeupdate=highlight;highlight();
+const notice=document.getElementById('notice');
+let timer;
+function announce(text){
+ clearTimeout(timer);notice.textContent=text;
+ timer=setTimeout(()=>notice.textContent='',2100);
+}
+async function copyText(el){
+ try{await navigator.clipboard.writeText(el.textContent);return true}catch{}
+ const selection=window.getSelection(),range=document.createRange();
+ range.selectNodeContents(el);
+ selection.removeAllRanges();selection.addRange(range);
+ try{
+  const plain=e=>{if(e.clipboardData){e.preventDefault();e.clipboardData.setData('text/plain',el.textContent)}};
+  document.addEventListener('copy',plain);
+  try{if(document.execCommand('copy')){selection.removeAllRanges();return true}}
+  finally{document.removeEventListener('copy',plain)}
+ }catch{}
+ return false;
+}
+for(const b of document.querySelectorAll('.copy')){
+ const label=b.querySelector('span'),original=label.textContent,field=document.getElementById(b.dataset.copy);
+ let reset;
+ b.onclick=async()=>{
+  if(!await copyText(field)){announce('请手动复制已选中的文字');return}
+  clearTimeout(reset);label.textContent='已复制';b.classList.add('done');
+  announce((field.id==='title'?'视频标题':'视频描述')+'已复制');
+  reset=setTimeout(()=>{label.textContent=original;b.classList.remove('done')},1700);
+ };
+}
+</script></body></html>

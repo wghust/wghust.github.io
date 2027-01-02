@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c1019"><meta name="robots" content="noindex">
+<title>梁启舟《今晚唔赶》原生口型版｜谁是音乐之王</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0e16;color:#fff6e5;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 23% 2%,#432a1d82,transparent 52%),radial-gradient(ellipse at 95% 67%,#15345988,transparent 61%)}main{width:min(94vw,1030px);margin:auto;padding:24px 0 56px}header,section,footer,nav,a,.brand{display:flex;align-items:center}header,section,footer{justify-content:space-between;gap:12px}.brand,h1,button b{font-family:"Songti SC",STSong,serif}.brand{gap:12px;font-size:19px;letter-spacing:2px;font-weight:bold;color:#f6d29a}small,footer{color:#a4a7b1;font-size:12px}video{display:block;width:100%;aspect-ratio:16/9;background:black;box-shadow:0 12px 46px #0006;margin:22px 0;border:1px solid #ffd29038;border-radius:6px}h1{margin:0;letter-spacing:.06em;font-size:clamp(27px,4.2vw,43px);line-height:1.25}h1 span{display:inline-block;color:#e9c496;font:500 17px/1.5 sans-serif;letter-spacing:.16em;vertical-align:middle;margin-left:15px}a{padding:9px 17px;color:#f3d19e;text-decoration:none;border:1px solid #f3d19e69;border-radius:24px;gap:6px;font-size:14px;white-space:nowrap}p{margin:12px 0 24px;color:#ccc8c1;letter-spacing:.025em}nav{gap:10px;margin:0 0 25px}button{cursor:pointer;text-align:left;flex:1;padding:14px 18px;background:#ffffff05;color:#f3e7d4;border:1px solid #ffffff1e;border-radius:5px;font:inherit}button b{font-size:18px;letter-spacing:.1em}button span{font-size:12px;font-variant-numeric:tabular-nums;color:#c6aa83;margin-right:14px}button:hover,button[aria-current=true],a:hover{background:#eab56914;border-color:#dbb87991}footer{border-top:1px solid #ffffff21;padding-top:15px;flex-wrap:wrap}@media(max-width:630px){main{width:92%;padding:19px 0}nav{gap:4px}button{padding:9px 5px}button span{margin-right:0}button b{font-size:14px}button span{display:block}small{font-size:11px}h1 span{display:block;margin:7px 0 0;font-size:14px}p{font-size:14px}.brand{font-size:16px;gap:6px}video{margin:19px 0}a{font-size:13px;padding:7px 12px}}
+</style></head><body><main>
+<header><div class="brand"><svg viewBox="0 0 40 32" width="34" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9 6L20 3l8 12 9-6-4 15H7zM8 29h24"/></svg>谁是音乐之王</div><small>原生口型版　/　05:15</small></header>
+<video controls playsinline preload="metadata" poster="poster.jpg?v=2" src="tonight.mp4" aria-label="梁启舟演唱今晚唔赶及导师点评"></video>
+<section><h1>今晚唔赶<span>梁启舟</span></h1><a href="tonight.mp4" download="谁是音乐之王-梁启舟-今晚唔赶-原生口型版.mp4"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v14m-6-6 6 6 6-6M4 16v5h16v-5"/></svg>下载成片</a></section>
+<p>沿用 LibTV 原片口型，按乐句调整剪辑。点选下方片段，查看演唱近景。</p>
+<nav aria-label="章节"><button data-t="0" aria-current="true"><span>00:00</span><b>开场</b></button><button data-t="35.5"><span>00:35</span><b>主歌</b></button><button data-t="84.25"><span>01:24</span><b>副歌</b></button><button data-t="262"><span>04:22</span><b>尾句</b></button><button data-t="282"><span>04:42</span><b>点评</b></button></nav>
+<footer><div>主持　周叙　　导师　陆峥 · 沈弦 · 程律 · 林听禾</div><div>AI 虚构节目　/　LibTV HappyWan · 480P</div></footer>
+</main><script>
+const v=document.querySelector('video'),buttons=Array.from(document.querySelectorAll('button'))
+buttons.forEach(b=>b.onclick=()=>{v.currentTime=Number(b.dataset.t);v.play().catch(()=>{})})
+v.ontimeupdate=()=>{const b=buttons.filter(x=>Number(x.dataset.t)<=v.currentTime).pop();buttons.forEach(x=>x.setAttribute('aria-current',x===b?'true':'false'))}
+</script></body></html>
